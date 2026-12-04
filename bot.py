@@ -177,6 +177,11 @@ def bf_line(now):
         return "🖤 <b>بلاك فرايداي على أمازون إيطاليا</b>\n"
     if now.month == 12 and now.day <= 24:
         return "🎄 <b>عروض الكريسماس — جهّز هداياك بدري</b>\n"
+    d = now.strftime("%Y-%m-%d")
+    if "2027-02-01" <= d <= "2027-03-08":          # Ramadan 1448 starts around 8 Feb 2027
+        return "🌙 <b>رمضان كريم — جهّز بيتك للشهر الكريم</b>\n"
+    if "2027-03-09" <= d <= "2027-03-12":
+        return "🎉 <b>عيد فطر سعيد — كل سنة وانتم طيبين</b>\n"
     return ""
 
 

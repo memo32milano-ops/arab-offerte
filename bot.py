@@ -207,12 +207,12 @@ def pick_evergreen(st, now):
     last = st.setdefault("eg_last", {})
     today = now.strftime("%Y-%m-%d")
     ok = [d for d in pool if d.get("until", "9999") >= today and d.get("from", "0000") <= today
-          and d["asin"] not in st["posted"][-25:]]
+          and d["asin"] not in st["posted"][-40:]]
     if not ok:
         return None
     ok.sort(key=lambda d: last.get(d["asin"], ""))          # longest-not-posted first
     d = ok[0]
-    if d["asin"] in last and (now.date() - datetime.strptime(last[d["asin"]], "%Y-%m-%d").date()).days < 12:
+    if d["asin"] in last and (now.date() - datetime.strptime(last[d["asin"]], "%Y-%m-%d").date()).days < 18:
         return None                                       # everything was posted recently
     return d
 

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "d1204-B0D6MZL2XW",
+  "asin": "B0D6MZL2XW",
+  "title": "دفاية Philips Serie 3000 (termoventilatore)",
+  "hook": "بتدفّي الأوضة في دقايق، صغيرة وبتتنقل من أوضة لأوضة",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "d1204-B0F9Z3LC9P",
+  "asin": "B0F9Z3LC9P",
+  "title": "قلاية هوائية Melchioni Marianna Plus",
+  "hook": "بطاطس ومحمّر مقرمش من غير زيت تقريباً، وبتوفّر وقت الطبخ",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "a1204-gifts",
+  "type": "album",
+  "asin": "album",
+  "title": "🎄 هدايا الكريسماس للعيلة والأصحاب",
+  "items": [
+   {
+    "asin": "B07KLT2PJ5",
+    "title": "برفان Tommy Hilfiger Tommy Now 100ml",
+    "hook": "",
+    "new": null,
+    "old": null
+   },
+   {
+    "asin": "B0FDG9QKX1",
+    "title": "حزام Tommy Hilfiger جلد",
+    "hook": "",
+    "new": null,
+    "old": null
+   },
+   {
+    "asin": "B0953X73TP",
+    "title": "ساعة Garmin Forerunner 55 للجري",
+    "hook": "",
+    "new": null,
+    "old": null
+   },
+   {
+    "asin": "B0CF5Y218J",
+    "title": "ماكينة قهوة Nescafé Dolce Gusto Genio S",
+    "hook": "",
+    "new": null,
+    "old": null
+   },
+   {
+    "asin": "B0HMG4VPM8",
+    "title": "تراكر لتتبّع المفاتيح والشنط (4 قطع)",
+    "hook": "",
+    "new": null,
+    "old": null
+   }
+  ]
+ },
+ {
+  "id": "d1204-B0H5RJNCXT",
+  "asin": "B0H5RJNCXT",
+  "title": "موبايل Honor 600 Smart 5G",
+  "hook": "بطارية جامدة بتقعد يومين وشاشة كبيرة، والخصم عليه قوي النهارده",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "d1204-B0F8QSLQLK",
+  "asin": "B0F8QSLQLK",
+  "title": "مكنسة ومساحة Tineco FLOOR ONE i5 Stretch",
+  "hook": "بتكنس وتمسح في نفس الوقت، ومن أكتر الأجهزة مبيعاً على أمازون دلوقتي",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "d1204-B0GKFQ3WVN",
+  "asin": "B0GKFQ3WVN",
+  "title": "روبوت مكنسة Lefant M330 Plus",
+  "hook": "بينضف البيت لوحده وانت في الشغل، وبيتحكم فيه من الموبايل",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "d1204-B0CF5Y218J",
+  "asin": "B0CF5Y218J",
+  "title": "ماكينة قهوة Nescafé Dolce Gusto Genio S",
+  "hook": "قهوة زي الكافيه في البيت بدوسة واحدة — هدية حلوة للكريسماس",
+  "new": null,
+  "old": null
+ },
+ {
+  "id": "d1204-B07KLT2PJ5",
+  "asin": "B07KLT2PJ5",
+  "title": "برفان Tommy Hilfiger Tommy Now 100ml",
+  "hook": "ريحة شبابي منعشة، هدية مضمونة للكريسماس",
+  "new": null,
+  "old": null
+ }
+]

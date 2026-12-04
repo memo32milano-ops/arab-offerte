@@ -492,6 +492,19 @@ def main():
             except Exception as e:   # one bad message must not stop the bot
                 print(f"[handle] {e}", file=sys.stderr)
 
+    # inbox.json: deals added from outside Telegram (e.g. by Claude via git); each id is taken once
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "inbox.json"), encoding="utf-8") as f:
+            inbox = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        inbox = []
+    done = set(st.setdefault("inbox_done", []))
+    for item in inbox:
+        if item.get("id") and item["id"] not in done:
+            st["queue"].append({k: v for k, v in item.items() if k != "id"})
+            st["inbox_done"].append(item["id"])
+    st["inbox_done"] = st["inbox_done"][-500:]
+
     slot = current_slot(now)
     key = now.strftime("%Y-%m-%d ") + (f"{slot[0]:02d}:{slot[1]:02d}" if slot else "")
     if slot and st.get("last_slot") != key:

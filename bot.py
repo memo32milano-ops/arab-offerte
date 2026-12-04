@@ -180,6 +180,43 @@ def bf_line(now):
     return ""
 
 
+def build_evergreen(d, now):
+    link = affiliate_link(d["asin"])
+    lines = [
+        bf_line(now) + f"⭐ <b>{html.escape(d['title'])}</b>",
+        "",
+        *( [f"✅ {html.escape(d['hook'])}"] if d.get("hook") else [] ),
+        "🏆 من الأكتر مبيعاً على أمازون إيطاليا",
+        "🚚 توصيل سريع لحد البيت • إرجاع سهل",
+        "",
+        f"👇 <a href=\"{link}\">شوف السعر والعرض الحالي</a>",
+        "#الأكثر_مبيعا #adv",
+    ]
+    return "\n".join(lines), link
+
+
+EVERGREEN_SLOTS = {(10, 30), (15, 0), (19, 30)}   # best sellers only fill these slots when no fresh deal is queued
+
+
+def pick_evergreen(st, now):
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "evergreen.json"), encoding="utf-8") as f:
+            pool = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+    last = st.setdefault("eg_last", {})
+    today = now.strftime("%Y-%m-%d")
+    ok = [d for d in pool if d.get("until", "9999") >= today and d.get("from", "0000") <= today
+          and d["asin"] not in st["posted"][-25:]]
+    if not ok:
+        return None
+    ok.sort(key=lambda d: last.get(d["asin"], ""))          # longest-not-posted first
+    d = ok[0]
+    if d["asin"] in last and (now.date() - datetime.strptime(last[d["asin"]], "%Y-%m-%d").date()).days < 12:
+        return None                                       # everything was posted recently
+    return d
+
+
 def build_post(d, now):
     # Amazon's policies forbid showing prices that were typed by hand (only API/Amazon-served
     # prices are allowed), so posts never show a price: the link preview and Amazon page do.
@@ -512,9 +549,16 @@ def main():
         if st["queue"]:
             publish_next(st, now)                      # your own picks come first
         else:
-            # only real products are posted; with an empty queue we remind the admin (once a day)
+            eg = pick_evergreen(st, now) if slot in EVERGREEN_SLOTS else None
             today = now.strftime("%Y-%m-%d")
-            if st.get("admin_id") and st.get("empty_note") != today:
+            if eg:
+                text, link = build_evergreen(eg, now)
+                if send_product(eg, text, link).get("ok"):
+                    st["eg_last"][eg["asin"]] = today
+                    st["posted"] = (st["posted"] + [eg["asin"]])[-300:]
+                    st["last_post"] = now.isoformat()
+                    st["total_posted"] += 1
+            elif slot not in EVERGREEN_SLOTS and st.get("admin_id") and st.get("empty_note") != today:
                 st["empty_note"] = today
                 reply(st["admin_id"], "📭 طابور العروض فاضي، ومش هنشر صور رمزية.\n"
                                       "ابعتلي لينكات منتجات من أمازون (زرار مشاركة) وأنا أنزلها بصورتها الحقيقية.")

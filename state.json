@@ -2,13 +2,6 @@
  "offset": 484304965,
  "queue": [
   {
-   "asin": "B0F9Z3LC9P",
-   "title": "قلاية هوائية Melchioni Marianna Plus",
-   "hook": "بطاطس ومحمّر مقرمش من غير زيت تقريباً، وبتوفّر وقت الطبخ",
-   "new": null,
-   "old": null
-  },
-  {
    "type": "album",
    "asin": "album",
    "title": "🎄 هدايا الكريسماس للعيلة والأصحاب",
@@ -86,7 +79,7 @@
    "old": null
   }
  ],
- "last_post": "2026-12-04T21:40:53.810035+01:00",
+ "last_post": "2026-12-04T22:15:20.279562+01:00",
  "posted": [
   "B0FC2LC44J",
   "B0976YC7BM",
@@ -161,13 +154,14 @@
   "B07BLF945D",
   "B07MZYR3TY",
   "B0H7T17554",
-  "B0D6MZL2XW"
+  "B0D6MZL2XW",
+  "B0F9Z3LC9P"
  ],
  "admin_id": 9298966416,
  "heartbeat": "2026-12-04",
- "total_posted": 89,
+ "total_posted": 90,
  "camp_i": 1,
- "last_slot": "2026-12-04 21:00",
+ "last_slot": "2026-12-04 22:15",
  "empty_note": "2026-12-04",
  "inbox_done": [
   "d1204-B0D6MZL2XW",

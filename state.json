@@ -2,48 +2,6 @@
  "offset": 484304965,
  "queue": [
   {
-   "type": "album",
-   "asin": "album",
-   "title": "🎄 هدايا الكريسماس للعيلة والأصحاب",
-   "items": [
-    {
-     "asin": "B07KLT2PJ5",
-     "title": "برفان Tommy Hilfiger Tommy Now 100ml",
-     "hook": "",
-     "new": null,
-     "old": null
-    },
-    {
-     "asin": "B0FDG9QKX1",
-     "title": "حزام Tommy Hilfiger جلد",
-     "hook": "",
-     "new": null,
-     "old": null
-    },
-    {
-     "asin": "B0953X73TP",
-     "title": "ساعة Garmin Forerunner 55 للجري",
-     "hook": "",
-     "new": null,
-     "old": null
-    },
-    {
-     "asin": "B0CF5Y218J",
-     "title": "ماكينة قهوة Nescafé Dolce Gusto Genio S",
-     "hook": "",
-     "new": null,
-     "old": null
-    },
-    {
-     "asin": "B0HMG4VPM8",
-     "title": "تراكر لتتبّع المفاتيح والشنط (4 قطع)",
-     "hook": "",
-     "new": null,
-     "old": null
-    }
-   ]
-  },
-  {
    "asin": "B0H5RJNCXT",
    "title": "موبايل Honor 600 Smart 5G",
    "hook": "بطارية جامدة بتقعد يومين وشاشة كبيرة، والخصم عليه قوي النهارده",
@@ -79,7 +37,7 @@
    "old": null
   }
  ],
- "last_post": "2026-12-04T22:15:20.279562+01:00",
+ "last_post": "2026-12-05T08:00:24.073646+01:00",
  "posted": [
   "B0FC2LC44J",
   "B0976YC7BM",
@@ -155,11 +113,16 @@
   "B07MZYR3TY",
   "B0H7T17554",
   "B0D6MZL2XW",
-  "B0F9Z3LC9P"
+  "B0F9Z3LC9P",
+  "B07KLT2PJ5",
+  "B0FDG9QKX1",
+  "B0953X73TP",
+  "B0CF5Y218J",
+  "B0HMG4VPM8"
  ],
  "admin_id": 9298966416,
  "heartbeat": "2026-12-05",
- "total_posted": 90,
+ "total_posted": 91,
  "camp_i": 1,
  "last_slot": "2026-12-04 22:15",
  "empty_note": "2026-12-04",

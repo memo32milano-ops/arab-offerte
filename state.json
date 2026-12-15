@@ -1,7 +1,7 @@
 {
  "offset": 484304965,
  "queue": [],
- "last_post": "2026-12-15T15:00:45.795292+01:00",
+ "last_post": "2026-12-15T19:30:27.176707+01:00",
  "posted": [
   "B0FC2LC44J",
   "B0976YC7BM",
@@ -117,13 +117,14 @@
   "B0CRZ1FSHP",
   "B000VJXIVI",
   "B0BXPN4JDD",
-  "B0HJB6SQS3"
+  "B0HJB6SQS3",
+  "B0BG55YRZW"
  ],
  "admin_id": 9298966416,
  "heartbeat": "2026-12-15",
- "total_posted": 126,
+ "total_posted": 127,
  "camp_i": 1,
- "last_slot": "2026-12-15 18:00",
+ "last_slot": "2026-12-15 19:30",
  "empty_note": "2026-12-15",
  "inbox_done": [
   "d1204-B0D6MZL2XW",
@@ -165,6 +166,7 @@
   "B0CRZ1FSHP": "2026-12-14",
   "B000VJXIVI": "2026-12-14",
   "B0BXPN4JDD": "2026-12-15",
-  "B0HJB6SQS3": "2026-12-15"
+  "B0HJB6SQS3": "2026-12-15",
+  "B0BG55YRZW": "2026-12-15"
  }
 }
